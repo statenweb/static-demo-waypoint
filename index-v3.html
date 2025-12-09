@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staten Island Web Development and Web Design - StatenWeb</title>
+    <meta name="description" content="Staten Island web development agency in NYC specializing in high-quality mobile-friendly websites designed to convert clicks to customers.">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@700&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./output.css">
+</head>
+<body class="font-body">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg relative z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0">
+                    <img src="logo.png" alt="Staten Island Web Development and Web Design - StatenWeb" class="h-12 w-auto">
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#services" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Services</a>
+                        <a href="#features" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Features</a>
+                        <a href="#portfolio" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Portfolio</a>
+                        <a href="#about" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">About</a>
+                        <a href="#contact" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="#contact" class="bg-primary text-white px-6 py-2 rounded-lg text-sm font-semibold hover:bg-opacity-90 transition-colors">Get Quote</a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-primary focus:outline-none focus:text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#services" class="block text-gray-700 hover:text-primary px-3 py-2 text-base font-medium">Services</a>
+                <a href="#features" class="block text-gray-700 hover:text-primary px-3 py-2 text-base font-medium">Features</a>
+                <a href="#portfolio" class="block text-gray-700 hover:text-primary px-3 py-2 text-base font-medium">Portfolio</a>
+                <a href="#about" class="block text-gray-700 hover:text-primary px-3 py-2 text-base font-medium">About</a>
+                <a href="#contact" class="block text-gray-700 hover:text-primary px-3 py-2 text-base font-medium">Contact</a>
+                <a href="#contact" class="block bg-primary text-white px-3 py-2 text-base font-semibold mx-3 rounded-lg text-center">Get Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center" style="background-image: url('hero-v3.jpg'); background-size: cover; background-position: center;">
+        <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="max-w-2xl">
+                <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl text-white mb-6 leading-tight">
+                    Professional Web Development for <span class="text-white">Staten Island</span> Businesses
+                </h1>
+                <p class="text-xl md:text-2xl text-white mb-8 leading-relaxed">
+                    Staten Island web development agency in NYC specializing in high-quality mobile-friendly websites designed to convert clicks to customers.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="bg-primary text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-opacity-90 transition-colors text-center">
+                        Start Your Project
+                    </a>
+                    <a href="#portfolio" class="bg-white text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-100 transition-colors text-center">
+                        View Our Work
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl md:text-4xl text-gray-900 mb-4">
+                    Complete Web Development Services
+                </h2>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto">
+                    From custom website design to ongoing maintenance, we provide everything your Staten Island business needs to succeed online.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-primary rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-code text-2xl text-white"></i>
+                    </div>
+                    <h3 class="font-heading text-xl text-gray-900 mb-4">Custom Web Development</h3>
+                    <p class="text-gray-700 mb-6">Tailored websites built with modern technologies to meet your specific business requirements and goals.</p>
+                    <a href="#contact" class="text-primary font-semibold hover:text-opacity-80">Learn More <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+                
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-secondary rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-mobile-alt text-2xl text-white"></i>
+                    </div>
+                    <h3 class="font-heading text-xl text-gray-900 mb-4">Mobile-First Design</h3>
+                    <p class="text-gray-700 mb-6">Responsive websites that look perfect and function flawlessly on all devices, from phones to desktops.</p>
+                    <a href="#contact" class="text-primary font-semibold hover:text-opacity-80">Learn More <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+                
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-accent rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-search text-2xl text-white"></i>
+                    </div>
+                    <h3 class="font-heading text-xl text-gray-900 mb-4">SEO Optimization</h3>
+                    <p class="text-gray-700 mb-6">Built-in search engine optimization to help your Staten Island business rank higher in Google searches.</p>
+                    <a href="#contact" class="text-primary font-semibold hover:text-opacity-80">Learn More <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+                
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-primary rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-shopping-cart text-2xl text-white"></i>
+                    </div>
+                    <h3 class="font-heading text-xl text-gray-900 mb-4">E-Commerce Solutions</h3>
+                    <p class="text-gray-700 mb-6">Complete online store development with secure payment processing and inventory management.</p>
+                    <a href="#contact" class="text-primary font-semibold hover:text-opacity-80">Learn More <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+                
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-secondary rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-tools text-2xl text-white"></i>
+                    </div>
+                    <h3 class="font-heading text-xl text-gray-900 mb-4">Maintenance & Support</h3>
+                    <p class="text-gray-700 mb-6">Ongoing website maintenance, updates, and technical support to keep your site running smoothly.</p>
+                    <a href="#contact" class="text-primary font-semibold hover:text-opacity-80">Learn More <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+                
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-accent rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-rocket text-2xl text-white"></i>
+                    </div>
+                    <h3 class="font-heading text-xl text-gray-900 mb-4">Performance Optimization</h3>
+                    <p class="text-gray-700 mb-6">Fast-loading websites optimized for speed and performance to improve user experience and conversions.</p>
+                    <a href="#contact" class="text-primary font-semibold hover:text-opacity-80">Learn More <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="font-heading text-3xl md:text-4xl text-gray-900 mb-6">
+                        Why Choose StatenWeb for Your Business?
+                    </h2>
+                    <p class="text-xl text-gray-700 mb-8">
+                        We combine technical expertise with local market knowledge to deliver websites that not only look great but drive real business results for Staten Island companies.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-8 h-8 bg-primary rounded-full flex items-center justify-center mr-4 mt-1">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-gray-900 mb-2">Local Staten Island Focus</h3>
+                                <p class="text-gray-700">Deep understanding of the local market and customer preferences in Staten Island and NYC area.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-8 h-8 bg-primary rounded-full flex items-center justify-center mr-4 mt-1">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-gray-900 mb-2">Conversion-Focused Design</h3>
+                                <p class="text-gray-700">Every design element is strategically planned to convert visitors into paying customers.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-8 h-8 bg-primary rounded-full flex items-center justify-center mr-4 mt-1">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-gray-900 mb-2">Modern Technology Stack</h3>
+                                <p class="text-gray-700">Built with the latest web technologies for optimal performance, security, and scalability.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-8 h-8 bg-primary rounded-full flex items-center justify-center mr-4 mt-1">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-gray-900 mb-2">Ongoing Partnership</h3>
+                                <p class="text-gray-700">We're not just developers – we're your long-term digital partners committed to your success.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:pl-8">
+                    <div class="bg-gray-900 rounded-2xl p-8 text-white">
+                        <div class="flex items-center mb-6">
+                            <div class="w-12 h-12 bg-accent rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-chart-line text-xl text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold">Results That Matter</h3>
+                                <p class="text-gray-700">Measurable business growth</p>
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-2 gap-6 mb-8">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-gray-900 mb-2">95%</div>
+                                <div class="text-sm text-gray-700">Client Satisfaction</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-gray-900 mb-2">150+</div>
+                                <div class="text-sm text-gray-700">Projects Completed</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-gray-900 mb-2">3x</div>
+                                <div class="text-sm text-gray-700">Average Traffic Increase</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-gray-900 mb-2">24/7</div>
+                                <div class="text-sm text-gray-700">Support Available</div>
+                            </div>
+                        </div>
+                        
+                        <p class="text-gray-700 text-sm">
+                            "StatenWeb transformed our online presence and doubled our leads within 6 months. Their understanding of the local market made all the difference."
+                        </p>
+                        <p class="text-gray-900 font-semibold text-sm mt-2">- Local Business Owner</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-primary">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-heading text-3xl md:text-4xl text-white mb-6">
+                Ready to Grow Your Staten Island Business Online?
+            </h2>
+            <p class="text-xl text-gray-800 mb-8 max-w-2xl mx-auto">
+                Get a free consultation and custom quote for your web development project. Let's discuss how we can help you achieve your digital goals.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#contact" class="bg-white text-primary px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-100 transition-colors">
+                    Get Free Consultation
+                </a>
+                <a href="tel:(718) 555-0123" class="border-2 border-white text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-white hover:text-primary transition-colors">
+                    Call Now: (718) 555-0123
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="lg:col-span-2">
+                    <img src="logo.png" alt="Staten Island Web Development and Web Design - StatenWeb" class="h-12 w-auto mb-6">
+                    <p class="text-gray-200 mb-6 max-w-md">
+                        Staten Island web development agency specializing in high-quality mobile-friendly websites designed to convert clicks to customers. Serving NYC businesses since 2015.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-200 hover:text-gray-900 text-xl transition-colors">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="text-gray-200 hover:text-gray-900 text-xl transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-200 hover:text-gray-900 text-xl transition-colors">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="text-gray-200 hover:text-gray-900 text-xl transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-200 hover:text-white transition-colors">Web Development</a></li>
+                        <li><a href="#" class="text-gray-200 hover:text-white transition-colors">Mobile Design</a></li>
+                        <li><a href="#" class="text-gray-200 hover:text-white transition-colors">E-Commerce</a></li>
+                        <li><a href="#" class="text-gray-200 hover:text-white transition-colors">SEO Services</a></li>
+                        <li><a href="#" class="text-gray-200 hover:text-white transition-colors">Maintenance</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Contact Info</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-gray-900 mr-3"></i>
+                            <span class="text-gray-200">Staten Island, NY 10301</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-gray-900 mr-3"></i>
+                            <a href="tel:(718) 555-0123" class="text-gray-200 hover:text-white transition-colors">(718) 555-0123</a>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-gray-900 mr-3"></i>
+                            <a href="mailto:info@statenweb.com" class="text-gray-200 hover:text-white transition-colors">info@statenweb.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-200 text-sm">
+                    © 2024 StatenWeb. All rights reserved.
+                </p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-200 hover:text-white text-sm transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-200 hover:text-white text-sm transition-colors">Terms of Service</a>
+                    <a href="#" class="text-gray-200 hover:text-white text-sm transition-colors">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    // Mobile menu toggle
+    document.addEventListener('DOMContentLoaded', function() {
+      const mobileMenuButton = document.getElementById('mobile-menu-button');
+      const mobileMenu = document.getElementById('mobile-menu');
+
+      if (mobileMenuButton && mobileMenu) {
+        mobileMenuButton.addEventListener('click', function() {
+          mobileMenu.classList.toggle('hidden');
+        });
+      }
+    });
+    </script>
+
+<!-- Version Switcher - Only visible when ?switcher is in URL -->
+<style>
+  .version-switcher-bubble {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 99999;
+    display: none;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  .version-switcher-bubble.active {
+    display: block;
+  }
+
+  /* Toggle button - chat bubble style */
+  .version-toggle-btn {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+
+  .version-toggle-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+  }
+
+  .version-toggle-btn:active {
+    transform: scale(0.95);
+  }
+
+  .version-badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background: #ef4444;
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
+    border: 2px solid white;
+  }
+
+  /* Panel */
+  .version-panel {
+    position: absolute;
+    bottom: 76px;
+    right: 0;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    width: 280px;
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+    pointer-events: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .version-panel.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: all;
+  }
+
+  .version-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .version-panel-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+  }
+
+  .version-panel-close {
+    background: none;
+    border: none;
+    color: #6b7280;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: all 0.2s;
+  }
+
+  .version-panel-close:hover {
+    background: #f3f4f6;
+    color: #1f2937;
+  }
+
+  .version-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+  }
+
+  .version-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .version-btn {
+    padding: 10px;
+    background: #f9fafb;
+    border: 2px solid #e5e7eb;
+    color: #1f2937;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .version-btn:hover {
+    background: #f3f4f6;
+    border-color: #d1d5db;
+    color: #1f2937;
+  }
+
+  .version-btn.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-color: #667eea;
+    color: white;
+  }
+
+  .version-divider {
+    height: 1px;
+    background: #e5e7eb;
+    margin: 16px 0;
+  }
+
+  .copy-url-btn {
+    width: 100%;
+    padding: 10px 16px;
+    background: #10b981;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .copy-url-btn:hover {
+    background: #059669;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+  }
+
+  .copy-url-btn:active {
+    transform: translateY(0);
+  }
+
+  .copy-url-btn.copied {
+    background: #3b82f6;
+  }
+
+  .copy-url-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* Mobile responsive */
+  @media (max-width: 640px) {
+    .version-switcher-bubble {
+      bottom: 16px;
+      right: 16px;
+    }
+
+    .version-panel {
+      width: calc(100vw - 32px);
+      right: -8px;
+    }
+
+    .version-toggle-btn {
+      width: 56px;
+      height: 56px;
+      font-size: 18px;
+    }
+  }
+</style>
+
+<div class="version-switcher-bubble" id="versionSwitcher">
+  <!-- Toggle Button -->
+  <button class="version-toggle-btn" id="versionToggleBtn" onclick="toggleVersionPanel()">
+    <span id="currentVersionNum">1</span>
+    <span class="version-badge">3</span>
+  </button>
+
+  <!-- Panel -->
+  <div class="version-panel" id="versionPanel">
+    <div class="version-panel-header">
+      <div class="version-panel-title">Design Versions</div>
+      <button class="version-panel-close" onclick="closeVersionPanel()">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+          <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="version-label">Select Version</div>
+    <div class="version-buttons">
+      <button class="version-btn" data-version="1" onclick="switchVersion(1)">V1</button>
+      <button class="version-btn" data-version="2" onclick="switchVersion(2)">V2</button>
+      <button class="version-btn" data-version="3" onclick="switchVersion(3)">V3</button>
+    </div>
+
+    <div class="version-divider"></div>
+
+    <button class="copy-url-btn" onclick="copyCurrentURL()" id="copyUrlBtn">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+      </svg>
+      <span id="copyBtnText">Copy URL</span>
+    </button>
+  </div>
+</div>
+
+<script>
+  // Version switcher functionality
+  (function() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const hasSwitcher = urlParams.has('switcher');
+
+    if (hasSwitcher) {
+      // Show switcher bubble
+      const switcher = document.getElementById('versionSwitcher');
+      switcher.classList.add('active');
+
+      // Get current version from URL or filename
+      let currentVersion = parseInt(urlParams.get('v') || '1', 10);
+
+      // Try to detect version from filename or path
+      // Matches both: index-v2.html (local) and /index-v2 or /-v2 (production)
+      const pathMatch = window.location.pathname.match(/-v([123])(?:\.html)?$/);
+      if (pathMatch) {
+        currentVersion = parseInt(pathMatch[1], 10);
+      }
+
+      // Update UI
+      updateActiveButton(currentVersion);
+      updateVersionNumber(currentVersion);
+    }
+
+    function updateActiveButton(version) {
+      document.querySelectorAll('.version-btn').forEach(btn => {
+        btn.classList.remove('active');
+        if (parseInt(btn.dataset.version) === version) {
+          btn.classList.add('active');
+        }
+      });
+    }
+
+    function updateVersionNumber(version) {
+      const numDisplay = document.getElementById('currentVersionNum');
+      if (numDisplay) {
+        numDisplay.textContent = version;
+      }
+    }
+
+    window.toggleVersionPanel = function() {
+      const panel = document.getElementById('versionPanel');
+      panel.classList.toggle('show');
+    };
+
+    window.closeVersionPanel = function() {
+      const panel = document.getElementById('versionPanel');
+      panel.classList.remove('show');
+    };
+
+    window.switchVersion = function(version) {
+      // Close panel
+      closeVersionPanel();
+
+      const currentPath = window.location.pathname;
+      let newPath;
+
+      if (currentPath.endsWith('.html')) {
+        // Already has .html - just swap the version
+        newPath = currentPath.replace(/(-v[123])?\.html$/, `-v${version}.html`);
+      } else if (currentPath.endsWith('/') || currentPath === '') {
+        // Ends with / or empty - add index-vX.html
+        newPath = `${currentPath}index-v${version}.html`;
+      } else {
+        // No extension, no trailing slash - add -vX.html
+        newPath = `${currentPath}-v${version}.html`;
+      }
+
+      // Preserve query parameters
+      const url = new URL(window.location);
+      url.pathname = newPath;
+      window.location.href = url.toString();
+    };
+
+    window.copyCurrentURL = function() {
+      // Get current page URL and only remove the 'switcher' query parameter
+      const url = new URL(window.location);
+      url.searchParams.delete('switcher');
+
+      // Keep the current filename (with -v1, -v2, -v3) intact
+      const cleanUrl = url.toString();
+
+      // Copy to clipboard
+      navigator.clipboard.writeText(cleanUrl).then(() => {
+        const btn = document.getElementById('copyUrlBtn');
+        const btnText = document.getElementById('copyBtnText');
+
+        // Show success state
+        btn.classList.add('copied');
+        btnText.textContent = 'Copied!';
+
+        // Reset after 2 seconds
+        setTimeout(() => {
+          btn.classList.remove('copied');
+          btnText.textContent = 'Copy URL';
+        }, 2000);
+      }).catch(err => {
+        console.error('Failed to copy URL:', err);
+        alert('Failed to copy URL to clipboard');
+      });
+    };
+
+    // Close panel when clicking outside
+    document.addEventListener('click', function(e) {
+      const panel = document.getElementById('versionPanel');
+      const toggleBtn = document.getElementById('versionToggleBtn');
+
+      if (panel && toggleBtn &&
+          !panel.contains(e.target) &&
+          !toggleBtn.contains(e.target) &&
+          panel.classList.contains('show')) {
+        closeVersionPanel();
+      }
+    });
+  })();
+</script>
+
+<script>
+  // Set current year in copyright footer
+  (function() {
+    const currentYear = new Date().getFullYear();
+    
+    // Function to replace copyright years in text
+    function updateCopyrightYear(text) {
+      // Match common copyright patterns: © 2024, Copyright © 2024, &copy; 2024, etc.
+      return text.replace(/(©|&copy;|Copyright\s+(©|&copy;))\s*\d{4}/gi, function(match) {
+        return match.replace(/\d{4}/, currentYear);
+      }).replace(/\d{4}\s+(©|&copy;)/g, currentYear + ' $1');
+    }
+    
+    // Update footer copyright year
+    const footer = document.querySelector('footer');
+    if (footer) {
+      // Update text content of footer
+      const walker = document.createTreeWalker(
+        footer,
+        NodeFilter.SHOW_TEXT,
+        null,
+        false
+      );
+      
+      let node;
+      while (node = walker.nextNode()) {
+        if (node.textContent.trim()) {
+          const updated = updateCopyrightYear(node.textContent);
+          if (updated !== node.textContent) {
+            node.textContent = updated;
+          }
+        }
+      }
+      
+      // Also update innerHTML for any HTML entities
+      const originalHTML = footer.innerHTML;
+      const updatedHTML = updateCopyrightYear(originalHTML);
+      if (updatedHTML !== originalHTML) {
+        footer.innerHTML = updatedHTML;
+      }
+    }
+    
+    // Also check for copyright in any element with class containing 'copyright' or 'footer'
+    document.querySelectorAll('[class*="copyright"], [class*="footer"]').forEach(function(el) {
+      if (el.textContent && (el.textContent.includes('©') || el.textContent.includes('Copyright'))) {
+        const updated = updateCopyrightYear(el.textContent);
+        if (updated !== el.textContent) {
+          el.textContent = updated;
+        }
+      }
+    });
+  })();
+</script>
+</body>
+</html>
